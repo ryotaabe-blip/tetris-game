@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TETRIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="left-panel">
+      <div class="panel-box">
+        <div class="panel-label">SCORE</div>
+        <div id="score">0</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">LEVEL</div>
+        <div id="level">1</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">LINES</div>
+        <div id="lines">0</div>
+      </div>
+      <div class="panel-box sound-controls">
+        <div class="panel-label">SOUND</div>
+        <button id="toggle-bgm" class="sound-btn" title="BGM ON/OFF">♪ BGM</button>
+        <button id="toggle-sfx" class="sound-btn" title="SFX ON/OFF">♫ SFX</button>
+      </div>
+    </div>
+
+    <div id="game-area">
+      <canvas id="game-canvas" width="300" height="600"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="overlay-content">
+          <div id="overlay-title">GAME OVER</div>
+          <div id="overlay-score"></div>
+          <button id="restart-btn">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="right-panel">
+      <div class="panel-box">
+        <div class="panel-label">NEXT</div>
+        <canvas id="next-canvas" width="120" height="120"></canvas>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">HOLD</div>
+        <canvas id="hold-canvas" width="120" height="120"></canvas>
+      </div>
+      <div class="panel-box controls-info">
+        <div class="panel-label">CONTROLS</div>
+        <div class="key-row"><span class="key">←→</span> Move</div>
+        <div class="key-row"><span class="key">↑</span> Rotate</div>
+        <div class="key-row"><span class="key">↓</span> Soft Drop</div>
+        <div class="key-row"><span class="key">Space</span> Hard Drop</div>
+        <div class="key-row"><span class="key">C</span> Hold</div>
+        <div class="key-row"><span class="key">P</span> Pause</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
